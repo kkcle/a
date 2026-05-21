@@ -1,0 +1,28 @@
+[package]
+name = "capsule-runtime"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "capsule_runtime"
+path = "src/lib.rs"
+
+[[bin]]
+name = "capsule"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+wasmtime.workspace = true
+wasmtime-wasi.workspace = true
+cap-std.workspace = true
+wat.workspace = true
